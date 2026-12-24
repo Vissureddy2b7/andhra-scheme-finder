@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: andhra-scheme-finder
+    runtime: static
+    branch: main
+    buildCommand: echo "No build needed"
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
