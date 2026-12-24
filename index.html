@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andhra scheme finder</title>
+<meta name="description" content="Unofficial guide to Andhra Pradesh government schemes: benefits, eligibility, how to apply and sources. Search in English or Telugu.">
+<meta property="og:title" content="Andhra scheme finder">
+<meta property="og:description" content="Unofficial guide to Andhra Pradesh government schemes: benefits, eligibility, how to apply and sources. Search in English or Telugu.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0810);--ink:light-dark(#2b0a16,#fbe9dc);--soft:light-dark(#6b4450,#d3aeb0);--line:light-dark(#e6d3d6,#4b2431);--tur:light-dark(#ffc72e,#6d1029);--turink:light-dark(#4d0a1f,#ffe6a3);--mar:light-dark(#7a1230,#ffc72e);--onmar:light-dark(#fff,#2b0a16);--leaf:light-dark(#0b6b45,#7fd8ad);--field:light-dark(#fff,#2b0e19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Anek Telugu",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:800;text-wrap:balance}h2{font-size:clamp(26px,4vw,34px);line-height:1.1;font-weight:800}
+a{color:var(--mar)}.band{padding:clamp(28px,4vw,52px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+:focus-visible{outline:3px solid var(--mar);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--tur);color:var(--turink)}.hero p{max-width:60ch;margin-top:12px}.hero .note{font-size:15px}
+.hero a{color:inherit}
+.border{display:block;width:100%;height:46px}
+.find{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:12px;margin-top:24px}
+.find label{font-weight:700;font-size:15px;display:block;margin-bottom:4px}
+input,select{width:100%;height:50px;font:inherit;padding:0 14px;border:2px solid var(--turink);border-radius:6px;background:var(--field);color:var(--ink)}
+fieldset{border:0;padding:0;margin:20px 0 0}legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-weight:500;min-height:44px;padding:4px 16px;border:2px solid var(--turink);border-radius:6px;background:transparent;color:inherit;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--turink);color:var(--tur)}
+@media(max-width:560px){.find{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="band"><div class="in">
+<h1>Find your Andhra Pradesh scheme</h1>
+<p>See what each scheme pays, who qualifies and how to apply.</p>
+<p>Schemes of the Andhra Pradesh government led by Chief Minister N. Chandrababu Naidu. Nara Lokesh is Minister for Education, IT and Electronics.</p>
+<div class="find">
+<div><label for="q">Search in English or తెలుగు</label><input id="q" type="search" placeholder="Pension, gas, scholarship, రైతు" autocomplete="off"></div>
+<div><label for="st">Status</label><select id="st"><option value="">Any status</option><option value="run">Running now</option><option value="soon">Starting soon</option><option value="check">Confirm first</option><option value="wait">Not started</option></select></div>
+</div>
+<fieldset><legend>Who is it for?</legend><div class="chips" id="who"></div></fieldset>
+<p class="note">Unofficial guide, not a government website. Last checked 24 December 2026. It never asks for Aadhaar, OTP or bank details.</p>
+</div></div>
+<svg class="border" aria-hidden="true"><defs><pattern id="t" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M0 46L23 6L46 46Z" fill="var(--mar)"/><path d="M12 46L23 27L34 46Z" fill="var(--tur)"/><circle cx="0" cy="12" r="3.5" fill="var(--mar)"/><circle cx="46" cy="12" r="3.5" fill="var(--mar)"/></pattern></defs><rect width="100%" height="46" fill="url(#t)"/></svg>
+</header>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;margin-bottom:16px}
+#clear{font:inherit;font-weight:700;min-height:44px;background:none;border:0;color:var(--mar);text-decoration:underline;cursor:pointer}
+details.s{border-top:1px solid var(--line)}#list{border-bottom:1px solid var(--line)}
+.s summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.5fr) 130px 20px;gap:4px 20px;align-items:center;padding:16px 0}
+.s summary::-webkit-details-marker{display:none}.s summary:hover h3{text-decoration:underline}
+.s h3{font-size:20px;line-height:1.2;font-weight:700}.te{color:var(--soft);font-size:15px}.amt{font-weight:500}
+.tag{font-size:14px;font-weight:700}.run{color:var(--leaf)}.soon,.check{color:var(--mar)}.wait{color:var(--soft)}
+.pm::after{content:"+";font-size:26px;line-height:1;color:var(--mar)}[open] .pm::after{content:"−"}
+.d{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;padding:2px 0 26px}.d b{display:block}.d ul{margin:0;padding-left:20px}.d .src{grid-column:1/-1;font-size:15px;color:var(--soft)}
+#none{padding:24px 0}
+@media(max-width:700px){.s summary{grid-template-columns:minmax(0,1fr) 20px}.s summary>*{grid-column:1}.s .pm{grid-column:2;grid-row:1}.d{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="band"><div class="in">
+<div class="top"><h2 id="count" aria-live="polite">Schemes</h2><button id="clear" type="button" hidden>Clear filters</button></div>
+<div id="list"></div>
+<p id="none" hidden>No scheme here matches. Try a shorter word, or clear the filters. Your village or ward secretariat can also check for you.</p>
+</div></main>
+
+<style>
+.dates{background:var(--mar);color:var(--onmar)}
+.dates ol{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px 28px}
+.dates time{display:block;font-size:28px;font-weight:800;line-height:1.1;margin-bottom:4px}.past{opacity:.65}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px;margin-top:20px}.steps ol,.steps ul{margin:8px 0 0;padding-left:22px}.steps li{margin-bottom:8px}.steps h3{font-size:20px}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--tur);color:var(--turink)}footer p{max-width:75ch;margin-bottom:10px}
+</style>
+<section class="dates band"><div class="in"><h2>Dates to know</h2><ol>
+<li data-end="2026-12-24"><time datetime="2026-12-24">24 Dec 2026</time>Last reported day for new Auto Driver Sevalo applications</li>
+<li data-end="2026-12-26"><time datetime="2026-12-26">26 Dec 2026</time>NTR Baby Kits restart in government hospitals</li>
+<li data-end="2027-01-01"><time datetime="2027-01-01">1 Jan 2027</time>Planned statewide start of Sanjeevani health services</li>
+<li data-end="2027-01-05"><time datetime="2027-01-01">1–5 Jan 2027</time>Required e-KYC for eligible Auto Driver Sevalo applicants</li>
+<li data-end="2027-01-10"><time datetime="2027-01-10">10 Jan 2027</time>Auto Driver Sevalo 2026–27 launch</li>
+</ol></div></section>
+
+<section class="band"><div class="in"><h2>How to apply for most schemes</h2><div class="steps">
+<div><h3>Steps</h3><ol>
+<li>Go to your village or ward secretariat (Sachivalayam). Staff can check whether your household is eligible.</li>
+<li>Correct any mismatch in your household, land or school records first.</li>
+<li>Make sure your bank account is linked to Aadhaar, since most money is paid directly.</li>
+<li>Ask for an application number and keep it.</li>
+<li>Track it on the <a href="https://bm-sgsw.ap.gov.in/BM/Schemeout">state beneficiary portal</a>.</li></ol></div>
+<div><h3>Usually needed</h3><ul>
+<li>Aadhaar card</li><li>Rice card (ration card)</li><li>Bank passbook</li><li>Mobile number linked to Aadhaar</li>
+<li>Income, caste or disability certificate, if the scheme asks for it</li>
+<li>Land, school, vehicle or loom records, depending on the scheme</li></ul></div>
+</div></div></section>
+
+<footer class="band"><div class="in">
+<p><strong>Check before you rely on this.</strong> Amounts, dates and rules change. Government orders and secretariat staff have the final word. Some details come from news reports and scheme guides, linked under each entry.</p>
+<p>This list covers the main state schemes found so far. It does not include every departmental subsidy, and central schemes appear only where the state adds to them.</p>
+</div></footer>
+
+<script>
+{
+const W={all:'Most families',stu:'Students and youth',par:'Parents',wom:'Women',farm:'Farmers',old:'Seniors',dis:'People with disabilities',weav:'Weavers',fish:'Fishers',drv:'Drivers',sc:'SC, ST, BC, minorities',home:'Need a home'};
+const T={run:'Running now',soon:'Starting soon',check:'Confirm first',wait:'Not started'};
+const BM=['Beneficiary portal','https://bm-sgsw.ap.gov.in/BM/Schemeout'];
+const EDU=['Scheme notes, EduRev','https://edurev.in/t/548410/welfare-schemes-in-andhra-pradesh-for-appsc'];
+const BUD=['Budget 2026–27 notes, KP IAS','https://kpiasacademy.com/ap-economy/chapter-4-andhra-pradesh-budget-2026-27/'];
+const PRE=['Scheme notes, Prerana IAS','https://preranaics.in/editorial/andhra-pradesh-government-schemes-2026-appsc/'];
+const SEC='Through your village or ward secretariat.';
+// n name, t Telugu, o old names / search words, w who, a benefit, e eligibility, h how, x good to know, s status, l links
+const D=[
+{n:'NTR Bharosa pension',t:'ఎన్టీఆర్ భరోసా పెన్షన్',o:'YSR Pension Kanuka old age widow',w:['old','dis','wom','weav','fish','sc'],a:'₹4,000 to ₹15,000 a month',s:'run',
+e:['₹4,000: older people, widows, single women, weavers, toddy tappers, fishers, cobblers, transgender people, artists and people on ART','₹6,000: people with disabilities or multi-deformity leprosy','₹10,000: listed chronic diseases','₹15,000: paralysis with confinement to bed or wheelchair, severe muscular dystrophy','Household income limits apply: ₹10,000 a month in villages, ₹12,000 in towns'],
+h:SEC+' New applications open in windows. The last one found was 7 to 16 September 2026, so ask when the next opens.',x:'Old-age pension starts at 60. Some categories, such as weavers, qualify from 50.',l:[['Pension order, 2024 (PDF)','https://sspensions.ap.gov.in/SSP/Documents/GO%20MS%2043%2013.06.2024.pdf'],['September window','https://news.webindia123.com/news/Articles/India/20260907/4495522.html'],EDU]},
+{n:'Thalliki Vandanam',t:'తల్లికి వందనం',o:'Talliki Amma Vodi mother school',w:['par','stu','wom'],a:'₹15,000 a year for each child in school',s:'run',
+e:['Children in Class 1 to Intermediate at recognised schools and junior colleges','Household income up to ₹10,000 a month in villages or ₹12,000 in towns','Attendance of 75% or more, as reported by a scheme site','Land, vehicle, electricity and tax conditions also apply'],
+h:'Schools update student records, which are matched with household data. Check status online or at the secretariat.',x:'The mother or guardian normally receives ₹13,000. ₹2,000 goes to school upkeep. Payments for 2026–27 began on 22 July 2026.',l:[BM,['2026–27 order (PDF)','https://www.govtschemes.in/sites/default/files/2026-10/Andhra%20Pradesh%20Thalliki%20Vandanam%20Phase%20II%20GO%202026.pdf'],EDU,['Attendance rule, eGovtSchemes','https://www.egovtschemes.com/?p=25889']]},
+{n:'Annadata Sukhibhava',t:'అన్నదాత సుఖీభవ',o:'Rythu Bharosa PM Kisan farmer రైతు',w:['farm'],a:'₹20,000 a year for each farmer family',s:'run',
+e:['Landholding farmers eligible for PM-KISAN: ₹14,000 from the state plus ₹6,000 from the Centre','Eligible landless cultivators and tenant farmers: ₹20,000 from the state'],
+h:'Complete e-KYC and check your land record. Your secretariat or agriculture office can help.',x:'Paid in instalments of ₹7,000, ₹7,000 and ₹6,000. The second for 2026–27 was credited on 30 October 2026.',l:[EDU,BUD]},
+{n:'Stree Shakti',t:'స్త్రీ శక్తి',o:'free bus travel RTC women ఉచిత బస్సు',w:['wom','stu','dis'],a:'Free travel on five types of APSRTC bus',s:'run',
+e:['Women, girls and transgender people living in Andhra Pradesh','People with at least 40% disability, under a February 2026 order'],
+h:'No application. Show valid ID with your Andhra Pradesh address on the bus.',x:'Valid on Pallevelugu, Ultra Pallevelugu, City Ordinary, Metro Express and Express. Not valid on interstate, non-stop, AC, Super Luxury or Ultra Deluxe services.',l:[EDU,PRE]},
+{n:'Deepam 2.0',t:'దీపం 2.0',o:'free gas cylinder LPG గ్యాస్',w:['wom','all'],a:'3 free gas cylinders a year',s:'run',
+e:['A white rice card','An existing gas connection','A linked bank account'],
+h:'Book and pay for the cylinder. The money is refunded to your bank account.',x:'You get one in each four-month period: April to July, August to November, December to March. An unused cylinder is reported not to carry over.',l:[['Launch report, News On Air','https://www.newsonair.gov.in/ap-cm-chandrababu-naidu-launches-deepam-2-0-scheme-provides-free-gas-cylinders-for-eligible-families'],['Cylinder periods, BeInCareer','https://beincareer.com/ap-deepam-2-free-gas-cylinder-status-2026/'],['Eligibility, Deccan Chronicle','https://deccanchronicle.com/southern-states/andhra-pradesh/speaker-launches-deepam-scheme-announces-widespread-eligibility-1834770']]},
+{n:'Dr NTR Vaidya Seva',t:'డాక్టర్ ఎన్టీఆర్ వైద్య సేవ',o:'Aarogyasri Arogyasri health insurance hospital Ayushman ఆరోగ్యశ్రీ',w:['all','old','dis'],a:'Cashless treatment, up to ₹25 lakh a year for poorer families',s:'run',
+e:['Up to ₹25 lakh: families below the poverty line, and those listed with income up to ₹5 lakh a year','Up to ₹2.5 lakh: other families, as listed in the scheme guide','Confirm your own limit before planned treatment'],
+h:'Go to the Vaidya Mithra desk at a network hospital with your Aadhaar and rice card. Call 104 for help.',x:'Covers 3,257 procedures. An insurer pays the first ₹2.5 lakh and the state trust pays the rest.',l:[['Scheme guide','https://www.govtschemes.in/andhra-pradesh-dr-ntr-vaidya-seva-scheme'],['Hybrid model, Telangana Today','https://telanganatoday.com/andhra-govt-to-offer-cashless-health-services-under-ntr-vaidya-seva']]},
+{n:'NTR Baby Kit',t:'ఎన్టీఆర్ బేబీ కిట్',o:'newborn delivery hospital',w:['par','wom'],a:'Free 14-item kit for newborns',s:'soon',
+e:['Mothers who deliver in government hospitals'],h:'Given at the hospital. No separate application was reported.',x:'Restarts on 26 December 2026. Includes a baby bed with mosquito net, clothes, towel and toiletries.',l:[['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/ntr-baby-kit-scheme-to-be-revived-from-december-26-2016575'],['The South First','https://thesouthfirst.com/andhrapradesh/andhra-pradesh-to-restart-ntr-baby-kit-scheme-on-26-december-with-expanded-14-item-package/']]},
+{n:'Sanjeevani',t:'సంజీవని',o:'digital health screening telemedicine',w:['all','old'],a:'Health screening, digital records and telemedicine',s:'soon',
+e:['Planned for people across the state'],h:'Ask your local health centre once it starts in your area.',x:'Piloted in Kuppam from July 2025. The statewide start is planned for 1 January 2027.',l:[EDU]},
+{n:'Anna Canteens',t:'అన్న క్యాంటీన్లు',o:'food meal 5 rupees భోజనం',w:['all','drv'],a:'Cooked meals for ₹5',s:'run',
+e:['No eligibility rule found in our sources'],h:'Walk in to a canteen.',x:'269 canteens were open as of August 2026.',l:[EDU]},
+{n:'Auto Driver Sevalo',t:'ఆటో డ్రైవర్ల సేవలో',o:'Vahana Mitra taxi cab',w:['drv'],a:'₹15,000 a year',s:'run',
+e:['Auto, taxi and maxi cab drivers','Permanent residents of Andhra Pradesh'],h:'Online on the beneficiary portal or at your secretariat.',x:'New applications for 2026–27 were reported open from 17 to 24 December 2026. Eligible drivers must then complete e-KYC from 1 to 5 January 2027 to be paid. The launch is on 10 January.',l:[BM,['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-launch-auto-driver-sevalo-scheme-on-january-10-2014654'],['Scheme guide','https://www.govtschemes.in/andhra-pradesh-auto-driver-sevalo-scheme']]},
+{n:'Nethanna Sevalo',t:'నేతన్న సేవలో',o:'Nethanna Nestham Bharosa handloom loom',w:['weav'],a:'₹25,000 a year for each weaver family',s:'run',
+e:['Active handloom weaver families below the poverty line'],h:SEC,x:'Launched on 7 August 2026 with payments to 71,536 families.',l:[['Scheme guide','https://www.govtschemes.in/andhra-pradesh-nethanna-sevalo-scheme'],['Telangana Today','https://telanganatoday.com/ap-weavers-get-rs-25000-aid-as-naidu-launches-nethanna-sevalo-scheme']]},
+{n:'Free power for weavers',t:'నేతన్నలకు ఉచిత విద్యుత్',o:'electricity handloom powerloom current',w:['weav'],a:'200 free units a month, or 500 for powerlooms',s:'run',
+e:['Handloom weaver households: 200 units','Powerloom units: 500 units'],h:'Contact your handlooms office or secretariat.',x:'In force since 1 April 2026. You pay for units above the limit.',l:[['Official procedure (PDF)','https://handlooms.ap.gov.in/documents/Approved_SoP.pdf'],['News On Air','https://www.newsonair.gov.in/andhra-pradesh-government-launches-free-electricity-scheme-for-weavers']]},
+{n:'Matsyakara Sevalo',t:'మత్స్యకారుల సేవలో',o:'Matsyakara Bharosa fishermen fishing ban',w:['fish'],a:'₹20,000 a year during the fishing ban',s:'run',
+e:['Marine fishing families who lose work during the ban, 15 April to 14 June'],h:'Through your secretariat or fisheries office.',x:'The 2026 payment was made on 19 May.',l:[['Fisheries department','https://fisheries.ap.gov.in/'],EDU]},
+{n:'Diesel subsidy for fishing boats',t:'మత్స్యకార పడవలకు డీజిల్ సబ్సిడీ',o:'fuel boat',w:['fish'],a:'₹9 off each litre of diesel',s:'run',
+e:['Mechanised fishing boats working in Andhra waters'],h:'Ask your fisheries office about registration and approved pumps.',x:'Reported as continuing in 2026–27.',l:[['Angel One (Telugu)','https://www.angelone.in/news/government-schemes/andhra-pradesh-government-transfers-261-59-crore-to-fishermen-families-under-matsyakarula-sevalo-scheme-telugu']]},
+{n:'Fee reimbursement and hostel support',t:'పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్',o:'Vidya Deevena Vasathi Deevena scholarship post matric RTF MTF Jnanabhumi college',w:['stu','sc','dis'],a:'Tuition fees, plus ₹10,000 to ₹20,000 a year for living costs',s:'run',
+e:['SC, ST, BC, EBC, Kapu, minority and disabled students','Courses after Class 10, including ITI, polytechnic and degree','Family income up to ₹2.5 lakh a year on the portal. An older department page says ₹2 lakh for SC students','Attendance of 75% or more'],h:'Through your college on the JnanaBhumi portal.',x:'Living support is ₹10,000 for ITI, ₹15,000 for polytechnic and ₹20,000 for degree and above. The portal text may be from an earlier year, so confirm with your college.',l:[['JnanaBhumi portal','https://jnanabhumi.ap.gov.in'],['Scholarship guide','https://aimindia.in/ap-state-scholarship/']]},
+{n:'Ambedkar Overseas Vidya Nidhi',t:'అంబేద్కర్ ఓవర్సీస్ విద్యా నిధి',o:'Videshi Vidya Deevena study abroad foreign',w:['stu','sc'],a:'Help with study abroad, listed at up to ₹10 lakh',s:'check',
+e:['SC, ST, BC, minority, EBC and Kapu students','Last published rules, 2023–24: age up to 35, 60% marks, family income up to ₹8 lakh, one person per family','A PG, PhD or MBBS place at a top-50 ranked institution'],h:'Through the JnanaBhumi portal when applications open.',x:'Official pages disagree: one gives an income limit of ₹6 lakh, the other ₹8 lakh. We could not confirm the 2026–27 rules or dates.',l:[['Social Welfare Department','https://socialwelfare.apcfss.in/Education.html'],['JnanaBhumi portal','https://jnanabhumi.ap.gov.in']]},
+{n:'Vidyarthi Mitra kits',t:'విద్యార్థి మిత్ర కిట్లు',o:'Vidya Kanuka Sarvepalli Radhakrishnan uniform books bag shoes',w:['stu','par'],a:'Free uniform, shoes, bag and books',s:'run',
+e:['Students in government schools'],h:'Given at school. No application.',x:'Named after Dr Sarvepalli Radhakrishnan.',l:[['Markapuram district','https://markapuram.ap.gov.in/?p=2794'],['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/free-electricity-to-44000-government-schools-across-ap-lokesh-1864178']]},
+{n:'Dokka Seethamma midday meal',t:'డొక్కా సీతమ్మ మధ్యాహ్న భోజనం',o:'Gorumudda school lunch food',w:['stu','par'],a:'Free hot lunch on college and school days',s:'run',
+e:['Students in government schools','Intermediate students in government junior colleges'],h:'Served on campus. No application.',x:'Extended to government junior colleges in January 2025.',l:[BUD,['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/ministers-across-ap-launch-dokka-seethamma-mid-day-meal-scheme-for-junior-college-students-1851944']]},
+{n:'NTR Vidya Lakshmi',t:'ఎన్టీఆర్ విద్యాలక్ష్మి',o:'DWCRA education loan Stree Nidhi డ్వాక్రా',w:['wom','par'],a:'Education loan of ₹10,000 to ₹1 lakh at 4%',s:'check',
+e:['Members of DWCRA self-help groups','For the education of up to two children'],h:'Ask your group leader or Stree Nidhi.',x:'This is a loan, repaid in up to 48 instalments. Confirm it is available in your area.',l:[['GSWS Helper (Telugu)','https://www.gswshelper.com/2026/02/dwcra-women-schemes-ntr-vidyalakshmi.html']]},
+{n:'NTR Kalyana Lakshmi',t:'ఎన్టీఆర్ కల్యాణలక్ష్మి',o:'DWCRA marriage loan daughter wedding Stree Nidhi డ్వాక్రా పెళ్లి',w:['wom','par'],a:'Marriage loan of ₹10,000 to ₹1 lakh at 4%',s:'check',
+e:['Members of DWCRA self-help groups, for a daughter’s marriage'],h:'Ask your group leader or Stree Nidhi. A wedding invitation and cost estimate are listed as required.',x:'This is a loan, repaid in up to 48 instalments. In July 2026 the minister was still asking officials to launch it.',l:[['Deccan Chronicle, July 2026','https://www.deccanchronicle.com/southern-states/andhra-pradesh/swayam-ap-brand-to-hit-markets-from-august-1-1969177'],['Scheme Alerts','https://www.schemealerts.com/andhra-pradesh/ap-government-to-launch-two-new-schemes-for-dwcra-women'],['GSWS Helper (Telugu)','https://www.gswshelper.com/2026/02/dwcra-women-schemes-ntr-vidyalakshmi.html']]},
+{n:'Chandranna Pelli Kanuka',t:'చంద్రన్న పెళ్లి కానుక',o:'Kalyanamasthu Shaadi Tohfa marriage gift intercaste wedding పెళ్లి',w:['sc','dis','wom'],a:'Marriage gift, amount not settled',s:'wait',
+e:['Earlier versions covered SC, ST, BC, minority and disabled brides, and inter-caste couples'],h:'We found nothing to apply for yet. Do not pay anyone who offers to register you.',x:'In 2025 the government told the High Court the scheme was still being drawn up. A scheme site listed it as inactive in June 2026.',l:[['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/hc-hears-muslims-plea-for-chandranna-pelli-kanuka-benefit-1902926'],['TeluguSchemes','https://teluguschemes.co.in/schemes/chandranna-pelli-kanuka-scheme/']]},
+{n:'House sites for the poor',t:'అందరికీ ఇళ్లు',o:'Housing for All Andariki Illu land plot patta స్థలం',w:['home','wom'],a:'3 cents of land in villages, 2 cents in towns',s:'run',
+e:['Families below the poverty line with a white ration card','No house or house site of your own anywhere in the state'],h:SEC,x:'Issued in a woman’s name. Full ownership comes after ten years.',l:[['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/housing-for-all-ap-issues-guidelines-for-allotment-of-house-sites-1857107'],['Order text','https://www.apteachers.in/2025/01/ap-housing-for-all-2025-house-site.html']]},
+{n:'House building help',t:'ఇంటి నిర్మాణ సాయం',o:'NTR Housing PMAY Mana Illu Jagananna Colony ఇల్లు',w:['home','sc'],a:'₹2.5 lakh in towns, ₹2.39 lakh package in villages',s:'run',
+e:['Poor families without a permanent house','Extra: ₹50,000 for SC, BC and minority families, ₹75,000 for ST, ₹1 lakh for particularly vulnerable tribal groups'],h:'Through your secretariat or the housing department.',x:'The village figure is not all cash. It counts money through self-help groups, job-scheme work and toilet support. You pay any cost above the approved amount.',l:[['Town houses, The Hans India','https://www.thehansindia.com/news/cities/amaravati/ap-govt-sanctions-17912-houses-under-pmay-u-20-1116243'],['Village houses, The Hans India','https://www.thehansindia.com/andhra-pradesh/ap-fixes-rs-239-lakh-unit-cost-for-pmay-gramin-20-houses-1057161'],['Extra help, Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-targets-1663-lakh-houses-by-2029-to-ensure-home-for-every-poor-family-1963578']]},
+{n:'Free rooftop solar for SC and ST homes',t:'ఎస్సీ, ఎస్టీ ఇళ్లకు ఉచిత సోలార్',o:'PM Surya Ghar electricity panel current',w:['sc','home'],a:'2 kW system worth about ₹1.25 lakh, free',s:'run',
+e:['SC and ST households using up to 200 units of power'],h:'Ask your electricity office or secretariat if your area is covered.',x:'Being rolled out in phases by area.',l:[['Deccan Chronicle','https://www.deccanchronicle.com/southern-states/andhra-pradesh/free-rooftop-solar-units-launched-for-4200-sc-st-households-in-puthalapattu-1952297']]},
+{n:'Amarajeevi Jaladhara',t:'అమరజీవి జలధార',o:'Jal Jeevan tap water connection నీరు',w:['all','home'],a:'Household tap water connection',s:'run',
+e:['Rural homes without a tap connection'],h:'Ask your panchayat about the plan for your village.',x:'The state aims to connect another 27 lakh rural families.',l:[['Telugu Times','https://www.telugutimes.net/en/politics/navyandhra/nine-priority-programmes-in-seven-days-reflect-cm-chandrababu-naidus-integrated-approach-to-welfare-development-and-good-governance-362421.html']]},
+{n:'Crop Cultivator Rights Card',t:'కౌలు రైతు గుర్తింపు కార్డు',o:'CCRC tenant farmer loan కౌలు రైతు',w:['farm'],a:'Access to crop loans and farm benefits for tenants',s:'run',
+e:['Farmers who cultivate leased land'],h:'Ask your secretariat or agriculture office.',x:'You may need this card to claim other farm support as a tenant.',l:[PRE]},
+{n:'Subsidised rice',t:'రేషన్ బియ్యం',o:'ration PDS rice card food బియ్యం',w:['all'],a:'Monthly food grain on your rice card',s:'run',
+e:['Households with an eligible rice card'],h:'Collect from your ration shop. Apply for a card at your secretariat.',x:'The rice card is also used to check eligibility for many other schemes.',l:[PRE]},
+{n:'Aadabidda Nidhi',t:'ఆడబిడ్డ నిధి',o:'1500 women monthly',w:['wom'],a:'₹1,500 a month promised to women',s:'wait',
+e:['Announced for adult women up to 59. Sources give the starting age as 18 or 19','No final rules issued'],h:'There is nothing to apply for yet. Do not pay anyone who offers to register you.',x:'No separate money was set aside in the 2026–27 budget.',l:[BUD,EDU]},
+{n:'Unemployment allowance',t:'నిరుద్యోగ భృతి',o:'Yuva Galam youth jobs 3000 Nirudyoga Bruthi',w:['stu'],a:'₹3,000 a month promised to unemployed youth',s:'wait',
+e:['No final rules issued'],h:'There is nothing to apply for yet. Do not pay anyone who offers to register you.',x:'No money was set aside in the 2026–27 budget.',l:[BUD,EDU]},
+{n:'Birth incentive',t:'పిల్లలే సంపద',o:'Pillale Sampada population third child',w:['par','wom'],a:'₹30,000 for a third child, ₹40,000 for a fourth',s:'check',
+e:['Families with a third or fourth child. We could not find the detailed rules'],h:'Ask your secretariat whether applications are open.',x:'Launched on 11 July 2026, but another source says public consultation comes before payments. We found no confirmation of payments.',l:[['The News Minute','https://www.thenewsminute.com/andhra-pradesh/population-preservation-is-necessary-says-cm-naidu-as-ap-unveils-child-incentive-scheme'],EDU]}
+];
+const $=i=>document.getElementById(i);let who='';
+const norm=s=>s.toLowerCase().normalize('NFC');
+$('who').innerHTML='<button type="button" data-w="" aria-pressed="true">Show all</button>'+Object.entries(W).map(([k,v])=>`<button type="button" data-w="${k}" aria-pressed="false">${v}</button>`).join('');
+$('list').innerHTML=D.map(d=>`<details class="s"><summary><div><h3>${d.n}</h3><span class="te" lang="te">${d.t}</span></div><span class="amt">${d.a}</span><span class="tag ${d.s}">${T[d.s]}</span><span class="pm" aria-hidden="true"></span></summary><div class="d"><div><b>Who qualifies</b><ul>${d.e.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><b>How to get it</b>${d.h}<br><br><b>Good to know</b>${d.x}</div><div class="src">Links: ${d.l.map(([a,b])=>`<a href="${b}">${a}</a>`).join(', ')}</div></div></details>`).join('');
+const rows=[...document.querySelectorAll('.s')],hay=D.map(d=>norm([d.n,d.t,d.o,d.a,...d.w.map(k=>W[k])].join(' ')));
+const show=()=>{const words=norm($('q').value).split(/\s+/).filter(Boolean),st=$('st').value;let c=0;
+D.forEach((d,i)=>{const ok=(!who||d.w.includes(who))&&(!st||d.s===st)&&words.every(w=>hay[i].includes(w));rows[i].hidden=!ok;c+=ok});
+$('count').textContent=c+(c===1?' scheme':' schemes');$('none').hidden=c>0;$('clear').hidden=!(who||st||words.length);
+document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===who));};
+const put=s=>{$('q').value=s?.q||'';$('st').value=s?.st||'';who=s?.who in W?s.who:'';show()};
+$('q').addEventListener('input',show);$('st').addEventListener('change',show);
+$('who').addEventListener('click',e=>{const b=e.target.closest('button');if(b){who=b.dataset.w;show()}});
+$('clear').addEventListener('click',()=>{put();$('q').focus()});
+const n=new Date(),today=[n.getFullYear(),String(n.getMonth()+1).padStart(2,'0'),String(n.getDate()).padStart(2,'0')].join('-');
+document.querySelectorAll('[data-end]').forEach(l=>{if(l.dataset.end<today){l.className='past';l.append(' (date passed)')}});
+show();
+}
+</script>
+</body>
+</html>
