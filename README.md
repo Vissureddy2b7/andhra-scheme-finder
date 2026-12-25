@@ -2,7 +2,7 @@
 
 An unofficial, searchable guide to Andhra Pradesh government schemes, in one static page. It is not a government website.
 
-- Search in English or Telugu, and filter by group or status.
+- Search in English or Telugu, and filter by group. Only schemes running now are shown.
 - Each scheme lists its benefit, eligibility, how to apply and sources.
 - No database, no build step, and no visitor details collected.
 
